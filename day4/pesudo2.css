@@ -1,0 +1,37 @@
+a:link{
+    color: red;
+}
+
+a:active{
+    color:violet;
+}
+
+a:visited{
+    color:pink;
+}
+
+#d1:focus{
+    color:yellow;
+    background:brown;
+    height: 200px;
+    width: 200px;
+}
+
+#d2:checked{
+    height: 100px;
+    width: 100px;
+    accent-color:red;
+}
+
+div{
+    border:2px solid;
+    height: 200px;
+    width: 200px;
+}
+
+
+div:hover{
+    background: pink;
+    cursor:pointer;
+}
+

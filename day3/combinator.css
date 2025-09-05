@@ -1,0 +1,15 @@
+div h1{
+    background-color: red;
+}
+
+div>h1{
+    background: green;
+}
+
+div>h1+h2{
+    background: indigo;
+}
+
+div>h1~h1{
+    background: aqua;
+} 

@@ -1,0 +1,44 @@
+section{
+    border:2px solid;
+    height: 300px;
+    width: 300px;
+    /* position: relative;
+    right: 10%; */
+}
+
+div,aside{
+    border: 2px solid;
+    height: 100px;
+    width: 100px;
+}
+
+div{
+    background: red;
+}
+
+aside{
+    background: aqua;
+    /* position: static;
+    left:20%;
+    right: 20%;
+    bottom: 20%;
+    top: 10%; */
+    
+    /* position: absolute;
+    left: 20%;
+    right: 40%;
+    top:0%;
+    bottom: 65%; */
+}
+
+nav{
+    border: 2px solid;
+    height: 50px;
+    background: orangered;
+    position: fixed;
+    width: 100%;
+
+    position: sticky;
+    top: 10%;
+}
+

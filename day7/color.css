@@ -1,0 +1,12 @@
+div{
+    border: 2px solid;
+    height: 100px;
+    width: 100px;
+    background: skyblue;
+    background: rgb(40, 70, 90);
+    background: rgba(40, 70, 90, 0.5);
+    background: #823131;
+    background: hsl(250, 93%, 42%);
+    background: hsla(250, 93%, 42%, 0.3);
+    
+}

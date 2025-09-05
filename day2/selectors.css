@@ -1,0 +1,19 @@
+#d1{
+    background-color:blueviolet;
+}
+
+.d2{
+    background-color:aqua;
+}
+
+h2{
+    color:red;
+}
+
+section,h3,div,h1{
+    border:2px solid;
+}
+
+*{
+    background-color:orange;
+}

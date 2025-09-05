@@ -1,0 +1,23 @@
+div{
+    background: red;
+    background: url('https://photosvibe.in/wp-content/uploads/2024/05/jai-shree-ram-images_49.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-size: 20%;
+    background-repeat: repeat-x;
+    background-repeat: repeat-y;
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-position: top right;
+    background-position: center;
+    background-position: center left;
+    background-position: center right;
+    background-position: bottom left;
+    background-position: bottom center;
+    background-position: bottom right;
+    background-position: top center;
+    background-attachment: fixed;
+    background-attachment: scroll;
+    background-attachment: fixed;
+    background-size: 100%;
+}

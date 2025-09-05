@@ -1,0 +1,23 @@
+ol>li+li+li+li+li+li{
+    background: red;
+}
+
+ol>li+li+li+li+li{
+    background: greenyellow;
+}
+
+ol>li+li+li+li{
+    background: orange;
+}
+
+ol>li+li+li+{
+    background: yellow;
+}
+
+ol>li+li{
+    background: pink;
+}
+
+ol>li{
+    background: indianred;
+}

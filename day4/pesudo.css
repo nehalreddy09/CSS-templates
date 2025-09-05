@@ -1,0 +1,39 @@
+p::first-letter{
+    background: red;
+}
+
+p::first-line{
+    background: aqua;
+}
+
+p::after{
+    content:"krishn";
+    content:url('https://www.dadabhagwan.org/images/trimandir/krishna/krishna-4.jpg')
+}
+
+p::before{
+    content:"radhee";
+    content:'😍'
+}
+
+input::placeholder{
+    color: red;
+    background: antiquewhite;
+}
+
+ol>li::marker{
+    content:'😊';
+}
+
+ol>li+li::marker{
+    content:'👌';
+}
+
+ol>li+li+li::marker{
+    content:'😉';
+}
+
+section::selection{
+    background: orange;
+    color: cadetblue;
+}

@@ -1,0 +1,34 @@
+#d1{
+    border: 2px solid;
+    height: 200px;
+    width: 200px;
+    overflow: hidden;
+    overflow: scroll;
+    overflow: auto;
+}
+
+#d2{
+    height:200px;
+    width:200px;
+    border:2px solid black;
+    overflow-inline:scroll;
+}
+
+#d3{
+    height:40px;
+    width:200px;
+    border:2px solid;
+    overflow-x:scroll;
+    overflow-y:hidden;
+}
+
+#d4{
+    height:20px;
+    width:300px;
+    border:2px solid red;
+}
+
+.d5{
+    display:inline;
+    border:2px solid blue;
+}

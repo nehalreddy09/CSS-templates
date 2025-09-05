@@ -1,0 +1,14 @@
+img{
+    height: 600px;
+    width: 1000px;
+    filter: blur(8px);
+    filter: brightness(200%);
+    filter: contrast(200%);
+    filter: grayscale(100);
+    filter: hue-rotate(150deg);
+    filter: invert(400%);
+    filter: opacity(10%);
+    filter: saturate(400%);
+    filter: sepia(200%);
+    filter: drop-shadow(80px 20px 10px gray);
+}

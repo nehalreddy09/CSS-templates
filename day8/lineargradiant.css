@@ -1,0 +1,41 @@
+div{
+    border: 2px solid;
+    height: 200px;
+    width: 200px;
+}
+#d1{
+    background: linear-gradient(red,green,orange,blue,indigo,pink,violet);
+}
+#d2{
+    background: linear-gradient(to bottom, red,green,orange,blue,indigo,pink,violet);
+}
+#d3{
+    background: linear-gradient(to top,red,green,orange,blue,indigo,pink,violet);
+}
+#d4{
+    background: linear-gradient(to right,red,green,orange,blue,indigo,pink,violet);
+}
+#d5{
+    background: linear-gradient(to left,red,green,orange,blue,indigo,pink,violet);
+}
+#d6{
+    background: radial-gradient(red,green,orange,blue,indigo,pink,violet);
+}
+#d7{
+    background: radial-gradient(farthest-side at 60% 70%,red,green,orange,blue,indigo,pink,violet);
+}
+#d8{
+    background: radial-gradient(farthest-corner at 60% 70%,red,green,orange,blue,indigo,pink,violet);
+}
+#d9{
+    background: radial-gradient(closest-side at 60% 70%,red,green,orange,blue,indigo,pink,violet);
+}
+#d10{
+    background: radial-gradient(closest-corner at 60% 70%,red,green,orange,blue,indigo,pink,violet);
+}
+#d11{
+    background: conic-gradient(red,green,orange,blue,indigo,pink,violet);
+}
+#d12{
+    background: linear-gradient(-48deg,red,green,orange,blue,indigo,pink,violet);
+}

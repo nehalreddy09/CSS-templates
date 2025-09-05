@@ -1,0 +1,23 @@
+div>h1:first-child{
+    background: red;
+}
+
+section>h3:last-child{
+    background: orange;
+}
+
+div>h3:first-of-type{
+    background: yellow;
+}
+
+div>h3:last-of-type{
+    background: aqua;
+}
+
+div>h1:nth-of-type(4){ 
+    background: indigo;
+}
+
+div>h1:nth-child(7){
+    background: blue;
+}

@@ -1,0 +1,30 @@
+section{
+    border: 2px solid;
+    height: 420px;
+    width: 400px;
+}
+
+div{
+    border: 2px solid;
+    height: 100px;
+    width: 100px;
+}
+
+#d1,#d0{
+    display: inline-flex;
+}
+
+#d2{
+    /* display: block; */
+    /* display: none; */
+    /* visibility: hidden; */
+    background: aqua;
+}
+
+#d2:hover{
+    background: red;
+    opacity: 0;
+    visibility: hidden;
+}
+
+
